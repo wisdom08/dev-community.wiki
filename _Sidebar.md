@@ -1,0 +1,30 @@
+<h2><a href="https://github.com/wisdom08/your-news/wiki">your news</a></h2>
+<h1>프로젝트 소개</h1>
+<ul>
+<li><a href="">기획</a></li>
+<li><a href="">아키텍처</a></li>
+<li><a href="">ERD</a></li>
+<li><a href="">API</a></li>
+</ul>
+
+<h1> 의사결정 고민 </h1>
+<ul>
+<li><a href="">??</a></li>
+<li><a href="">!!</a></li>
+</ul>
+
+<h1> 트러블슈팅 </h1>
+<ul>
+<li><a href="">??</a></li>
+<li><a href="">!!</a></li>
+</ul>
+
+
+<h1> 히스토리 </h1>
+<ul>
+<li><a href="">??</a></li>
+<li><a href="">!!</a></li>
+</ul>
+
+
+

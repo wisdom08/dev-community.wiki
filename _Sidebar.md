@@ -1,4 +1,4 @@
-<h2><a href="https://github.com/wisdom08/your-news/wiki">your news</a></h2>
+<h2><a href="https://github.com/wisdom08/dev-community/wiki">dev-community</a></h2>
 <h1>프로젝트 소개</h1>
 <ul>
 <li><a href="">기획</a></li>

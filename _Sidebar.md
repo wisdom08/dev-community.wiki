@@ -1,7 +1,7 @@
 <h2><a href="https://github.com/wisdom08/dev-community/wiki">dev-community</a></h2>
 <h1>프로젝트 소개</h1>
 <ul>
-<li><a href="">기획</a></li>
+<li><a href="https://github.com/wisdom08/dev-community/wiki/기획">기획</a></li>
 <li><a href="">아키텍처</a></li>
 <li><a href="">ERD</a></li>
 <li><a href="">API</a></li>

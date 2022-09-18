@@ -20,10 +20,10 @@
 </ul>
 
 
-<h1> 히스토리 </h1>
+<h1> 회고 </h1>
 <ul>
 <li><a href="">??</a></li>
-<li><a href="">!!</a></li>
+<li><a href="">[Iteration 1]Retorspective</a></li>
 </ul>
 
 

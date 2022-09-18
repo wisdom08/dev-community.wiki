@@ -22,8 +22,7 @@
 
 <h1> 회고 </h1>
 <ul>
-<li><a href="">??</a></li>
-<li><a href="">[Iteration 1]Retorspective</a></li>
+<li><a href="https://github.com/wisdom08/dev-community/wiki/%5BIteration-1%5D-Retorspective">[Iteration 1]Retorspective</a></li>
 </ul>
 
 

@@ -7,18 +7,6 @@
 <li><a href="">API</a></li>
 </ul>
 
-<h1> 의사결정 고민 </h1>
-<ul>
-<li><a href="">??</a></li>
-<li><a href="">!!</a></li>
-</ul>
-
-<h1> 트러블슈팅 </h1>
-<ul>
-<li><a href="">??</a></li>
-<li><a href="">!!</a></li>
-</ul>
-
 
 <h1> 회고 </h1>
 <ul>
